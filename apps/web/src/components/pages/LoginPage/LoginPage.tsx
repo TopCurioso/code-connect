@@ -1,0 +1,28 @@
+import { AuthFooter } from '../../organisms/AuthFooter'
+import { LoginForm, type LoginFormValues } from '../../organisms/LoginForm'
+import { SocialLogin, type SocialProvider } from '../../organisms/SocialLogin'
+import { AuthLayout } from '../../templates/AuthLayout'
+
+export function LoginPage() {
+  // TODO: integrate with the API once authentication is available.
+  function handleLogin(values: LoginFormValues) {
+    console.log('login', { email: values.email, remember: values.remember })
+  }
+
+  function handleSocialLogin(provider: SocialProvider) {
+    console.log('social login', provider)
+  }
+
+  return (
+    <AuthLayout
+      bannerSrc="/banner-login.png"
+      bannerAlt="Pessoa programando em um ambiente com telas e circuitos em verde"
+      title="Login"
+      subtitle="Boas-vindas! Faça seu login."
+    >
+      <LoginForm onSubmit={handleLogin} />
+      <SocialLogin onSelect={handleSocialLogin} />
+      <AuthFooter text="Ainda não tem conta?" linkLabel="Crie seu cadastro!" href="/cadastro" />
+    </AuthLayout>
+  )
+}
