@@ -9,7 +9,9 @@
     "lint": "oxlint",
     "test": "vitest run",
     "test:watch": "vitest",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:e2e": "playwright test",
+    "test:a11y": "vitest run src/a11y.test.tsx && playwright test e2e/a11y"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -17,6 +19,8 @@
     "react-router": "^8.5.3"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -25,6 +29,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
     "jsdom": "^31.0.1",
     "oxlint": "^1.94.0",
     "tailwindcss": "^4.3.5",

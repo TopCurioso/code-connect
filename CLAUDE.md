@@ -21,6 +21,7 @@ pnpm dev:api        # nest start --watch
 pnpm build          # build all apps (pnpm -r build)
 pnpm lint           # lint all apps
 pnpm test:api       # vitest run (unit, *.spec.ts beside the code)
+pnpm test:a11y      # web accessibility tests (WCAG 2.2 AA: axe + Playwright)
 ```
 
 Per-app scripts not wrapped at the root, e.g. `pnpm api test:e2e` (e2e lives in `apps/api/test/`, separate vitest config), `pnpm api test:watch`, `pnpm api format`.

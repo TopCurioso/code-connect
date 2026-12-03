@@ -19,3 +19,10 @@ Frontend (`apps/web`): React 19 + Vite + TypeScript, Tailwind v4, Vitest + Testi
 - Font sizes: use Tailwind's default type scale (`text-xs` … `text-3xl`) and pick the **closest** step to the Figma value. Do not add custom font-size tokens. On a tie, take the smaller step. Current mapping: 31px → `text-3xl`, 22px → `text-xl`, 18px → `text-lg`, 15px → `text-sm`, 12.5px → `text-xs`.
 - Widths, heights, spacing and positions: use the spacing scale (1 unit = 4px, fractional steps allowed, e.g. 486px → `h-121.5`, 78px → `px-19.5`) and the default ratios (`aspect-6/5`) instead of arbitrary values like `w-[407px]`.
 - Arbitrary values are acceptable only when no scale step can express them, e.g. the percentage insets that position the parts of Figma-exported SVG assets (`Logo`, background symbols).
+
+## Accessibility (WCAG 2.2 AA)
+
+- `pnpm test:a11y` (root or `apps/web`) runs both layers:
+  - `src/a11y.test.tsx` — axe-core per component in jsdom (Vitest). Add each new component here.
+  - `e2e/a11y/` — Playwright in Chromium (desktop + mobile): full axe scan incl. contrast, plus keyboard reach, focus visible/not obscured, reflow at 320px, 200% text, text spacing and 24px targets. New routes go in `e2e/a11y/pages.ts`.
+- First run: `pnpm web exec playwright install chromium`. Reports land in `playwright-report/` (gitignored).
