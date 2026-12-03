@@ -22,7 +22,7 @@ function BackgroundSymbol({ className }: { className: string }) {
     <div
       aria-hidden="true"
       data-testid="background-symbol"
-      className={`pointer-events-none absolute hidden h-[486px] w-[407px] overflow-clip opacity-30 lg:block ${className}`}
+      className={`pointer-events-none absolute hidden h-121.5 w-102 overflow-clip opacity-30 lg:block ${className}`}
     >
       <img
         src={symbolLeft}
@@ -53,11 +53,11 @@ export function AuthLayout({
 }: AuthLayoutProps) {
   return (
     <main className="relative flex min-h-svh items-center justify-center overflow-hidden bg-page p-4 sm:p-8">
-      <BackgroundSymbol className="top-0 left-[142px]" />
-      <BackgroundSymbol className="right-[142px] bottom-0" />
+      <BackgroundSymbol className="top-0 left-35.5" />
+      <BackgroundSymbol className="right-35.5 bottom-0" />
 
-      <div className="relative flex w-full max-w-[996px] flex-col gap-8 rounded-4xl border border-page bg-surface p-6 sm:px-[78px] sm:py-14 lg:flex-row lg:justify-between">
-        <div className="relative aspect-[23/20] w-full shrink-0 overflow-hidden lg:aspect-auto lg:w-[407px]">
+      <div className="relative flex w-full max-w-249 flex-col gap-8 rounded-4xl border border-page bg-surface p-6 sm:px-19.5 sm:py-14 lg:flex-row lg:justify-between">
+        <div className="relative aspect-6/5 w-full shrink-0 overflow-hidden lg:aspect-auto lg:w-102">
           <img
             src={bannerSrc}
             alt={bannerAlt}
@@ -67,7 +67,7 @@ export function AuthLayout({
           <Logo className="absolute bottom-8 left-1/2 -translate-x-1/2" />
         </div>
 
-        <section className="flex flex-col gap-6 lg:w-[410px] lg:px-8">
+        <section className="flex flex-col gap-6 lg:w-102.5 lg:px-8">
           <div className="flex flex-col gap-8">
             <header className="flex flex-col gap-6">
               <Heading>{title}</Heading>

@@ -4,7 +4,7 @@ import { Text } from '../../atoms/Text'
 
 const layouts = {
   /** Login: text above the link, both centered. */
-  stacked: { wrapper: 'flex flex-col items-center gap-2', text: 'text-small' },
+  stacked: { wrapper: 'flex flex-col items-center gap-2', text: 'text-sm' },
   /** Cadastro: text and link side by side, left aligned. */
   inline: { wrapper: 'flex flex-wrap items-center gap-2', text: 'text-lg' },
 } as const

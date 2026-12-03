@@ -12,7 +12,7 @@ export function Logo({ className = '' }: LogoProps) {
     <span
       role="img"
       aria-label="Code Connect"
-      className={`relative block h-10 w-[127.258px] shrink-0 overflow-clip ${className}`}
+      className={`relative block h-10 w-32 shrink-0 overflow-clip ${className}`}
     >
       <img
         src={symbolLeft}

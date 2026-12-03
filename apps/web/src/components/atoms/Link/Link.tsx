@@ -2,7 +2,7 @@ import type { ComponentProps } from 'react'
 import { Link as RouterLink } from 'react-router'
 
 const variants = {
-  default: 'text-small text-offwhite underline underline-offset-2 hover:text-primary',
+  default: 'text-sm text-offwhite underline underline-offset-2 hover:text-primary',
   highlight: 'text-lg text-primary hover:brightness-110',
 } as const
 
