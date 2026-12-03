@@ -1,8 +1,8 @@
 import type { ComponentProps } from 'react'
 
 const sizes = {
-  1: 'text-3xl font-semibold',
-  2: 'text-xl font-normal',
+  1: 'text-title font-semibold',
+  2: 'text-subtitle font-normal',
 } as const
 
 export type HeadingProps = ComponentProps<'h1'> & {

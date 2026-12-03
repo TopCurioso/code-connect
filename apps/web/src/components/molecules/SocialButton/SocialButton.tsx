@@ -9,10 +9,10 @@ export function SocialButton({ iconSrc, label, className = '', ...props }: Socia
   return (
     <button
       type="button"
-      className={`flex cursor-pointer flex-col items-center gap-1 text-sm text-offwhite transition hover:text-primary ${className}`}
+      className={`flex cursor-pointer flex-col items-center gap-1 text-label text-offwhite transition hover:text-primary ${className}`}
       {...props}
     >
-      <img src={iconSrc} alt="" className="size-8" />
+      <img src={iconSrc} alt="" />
       {label}
     </button>
   )

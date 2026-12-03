@@ -10,6 +10,16 @@
   --color-primary-dark: #132e35;
   --color-offwhite: #e1e1e1;
   --color-muted: #bcbcbc;
+
+  /* Type scale from the Figma text styles (Prompt, line-height 1.5). */
+  --text-title: 1.9375rem; /* 31px — Subtitle Large Semibold */
+  --text-title--line-height: 1.5;
+  --text-subtitle: 1.375rem; /* 22px — Paragraph Large */
+  --text-subtitle--line-height: 1.5;
+  --text-small: 0.9375rem; /* 15px — Paragraph Small */
+  --text-small--line-height: 1.5;
+  --text-label: 0.78125rem; /* 12.5px — Label */
+  --text-label--line-height: 1.5;
 }
 
 @layer base {

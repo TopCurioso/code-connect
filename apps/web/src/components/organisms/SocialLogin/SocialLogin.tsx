@@ -4,8 +4,8 @@ import { SocialButton } from '../../molecules/SocialButton'
 export type SocialProvider = 'github' | 'google'
 
 const providers: { id: SocialProvider; label: string; iconSrc: string }[] = [
-  { id: 'github', label: 'Github', iconSrc: '/Github.png' },
-  { id: 'google', label: 'Gmail', iconSrc: '/Google.png' },
+  { id: 'github', label: 'Github', iconSrc: '/github.svg' },
+  { id: 'google', label: 'Gmail', iconSrc: '/google.svg' },
 ]
 
 export type SocialLoginProps = {
@@ -15,9 +15,9 @@ export type SocialLoginProps = {
 
 export function SocialLogin({ onSelect, label = 'ou entre com outras contas' }: SocialLoginProps) {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-2">
       <Divider label={label} />
-      <div className="flex justify-center gap-8">
+      <div className="flex justify-center gap-6">
         {providers.map((provider) => (
           <SocialButton
             key={provider.id}

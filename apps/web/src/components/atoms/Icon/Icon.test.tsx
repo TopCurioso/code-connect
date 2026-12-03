@@ -13,4 +13,9 @@ describe('Icon', () => {
     const { container } = render(<Icon name="clipboard" size={32} />)
     expect(container.querySelector('svg')).toHaveAttribute('width', '32')
   })
+
+  it('renders the login icon', () => {
+    const { container } = render(<Icon name="login" />)
+    expect(container.querySelector('svg')).toHaveAttribute('data-icon', 'login')
+  })
 })

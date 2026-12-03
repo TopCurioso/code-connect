@@ -17,12 +17,13 @@ export function LoginPage() {
     <AuthLayout
       bannerSrc="/banner-login.png"
       bannerAlt="Pessoa programando em um ambiente com telas e circuitos em verde"
+      bannerPosition="51% center"
       title="Login"
       subtitle="Boas-vindas! Faça seu login."
+      footer={<AuthFooter text="Ainda não tem conta?" linkLabel="Crie seu cadastro!" href="/cadastro" />}
     >
       <LoginForm onSubmit={handleLogin} />
       <SocialLogin onSelect={handleSocialLogin} />
-      <AuthFooter text="Ainda não tem conta?" linkLabel="Crie seu cadastro!" href="/cadastro" />
     </AuthLayout>
   )
 }
