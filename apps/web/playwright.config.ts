@@ -10,6 +10,9 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
+    // The a11y tests inject styles to simulate user settings (200% text, text spacing).
+    // Real user stylesheets are not subject to the page's CSP, so the tests must bypass it too.
+    bypassCSP: true,
   },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
