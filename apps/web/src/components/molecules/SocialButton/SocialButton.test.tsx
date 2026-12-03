@@ -9,6 +9,15 @@ describe('SocialButton', () => {
     expect(container.querySelector('img')).toHaveAttribute('src', '/github.svg')
   })
 
+  it('renders the icon with its intrinsic size when given', () => {
+    const { container } = render(
+      <SocialButton iconSrc="/github.svg" iconSize={{ width: 33, height: 32 }} label="Github" />,
+    )
+    const img = container.querySelector('img')
+    expect(img).toHaveAttribute('width', '33')
+    expect(img).toHaveAttribute('height', '32')
+  })
+
   it('calls onClick when clicked', async () => {
     const onClick = vi.fn()
     render(<SocialButton iconSrc="/google.svg" label="Gmail" onClick={onClick} />)

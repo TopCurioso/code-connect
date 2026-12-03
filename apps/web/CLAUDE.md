@@ -26,3 +26,8 @@ Frontend (`apps/web`): React 19 + Vite + TypeScript, Tailwind v4, Vitest + Testi
   - `src/a11y.test.tsx` — axe-core per component in jsdom (Vitest). Add each new component here.
   - `e2e/a11y/` — Playwright in Chromium (desktop + mobile): full axe scan incl. contrast, plus keyboard reach, focus visible/not obscured, reflow at 320px, 200% text, text spacing and 24px targets. New routes go in `e2e/a11y/pages.ts`.
 - First run: `pnpm web exec playwright install chromium`. Reports land in `playwright-report/` (gitignored).
+
+## Performance (Lighthouse)
+
+- Measure against the production build, not the dev server: `pnpm build:web && pnpm preview:web` (http://localhost:4173), in an incognito window without extensions. The dev server serves unminified React and extension scripts pollute the results.
+- Raster images go in `public/` as WebP, with a smaller variant for `srcset` (e.g. `banner-login-816.webp`). Give every `<img>` its intrinsic `width`/`height`, and the LCP image `fetchPriority="high"`.

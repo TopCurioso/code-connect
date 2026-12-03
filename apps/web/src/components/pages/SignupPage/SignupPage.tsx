@@ -15,7 +15,8 @@ export function SignupPage() {
 
   return (
     <AuthLayout
-      bannerSrc="/banner-cadastro.png"
+      bannerSrc="/banner-cadastro.webp"
+      bannerSrcSet="/banner-cadastro-816.webp 816w, /banner-cadastro.webp 1344w"
       bannerAlt="Mulher de óculos programando em frente a telas com interfaces em verde"
       bannerPosition="60% center"
       title="Cadastro"

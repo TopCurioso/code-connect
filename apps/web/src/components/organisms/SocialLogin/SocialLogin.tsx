@@ -3,9 +3,15 @@ import { SocialButton } from '../../molecules/SocialButton'
 
 export type SocialProvider = 'github' | 'google'
 
-const providers: { id: SocialProvider; label: string; iconSrc: string }[] = [
-  { id: 'github', label: 'Github', iconSrc: '/github.svg' },
-  { id: 'google', label: 'Gmail', iconSrc: '/google.svg' },
+// Icon sizes match the SVGs' intrinsic dimensions (rounded).
+const providers: {
+  id: SocialProvider
+  label: string
+  iconSrc: string
+  iconSize: { width: number; height: number }
+}[] = [
+  { id: 'github', label: 'Github', iconSrc: '/github.svg', iconSize: { width: 33, height: 32 } },
+  { id: 'google', label: 'Gmail', iconSrc: '/google.svg', iconSize: { width: 28, height: 28 } },
 ]
 
 export type SocialLoginProps = {
@@ -23,6 +29,7 @@ export function SocialLogin({ onSelect, label = 'ou entre com outras contas' }: 
             key={provider.id}
             label={provider.label}
             iconSrc={provider.iconSrc}
+            iconSize={provider.iconSize}
             onClick={() => onSelect(provider.id)}
           />
         ))}

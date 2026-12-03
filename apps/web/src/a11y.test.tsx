@@ -45,7 +45,7 @@ const cases: [string, ReactElement][] = [
   // templates
   [
     'AuthLayout',
-    <AuthLayout bannerSrc="/banner-login.png" bannerAlt="Banner" title="Login" subtitle="Boas-vindas!">
+    <AuthLayout bannerSrc="/banner-login.webp" bannerAlt="Banner" title="Login" subtitle="Boas-vindas!">
       <p>conteúdo</p>
     </AuthLayout>,
   ],

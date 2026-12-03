@@ -9,7 +9,7 @@ describe('SignupPage', () => {
     expect(screen.getByText('Olá! Preencha seus dados.')).toBeInTheDocument()
     expect(screen.getByRole('img', { name: /Mulher de óculos/ })).toHaveAttribute(
       'src',
-      '/banner-cadastro.png',
+      '/banner-cadastro.webp',
     )
     expect(screen.getByLabelText('Nome')).toBeInTheDocument()
     expect(screen.getByLabelText('Email')).toBeInTheDocument()

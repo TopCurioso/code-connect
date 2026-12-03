@@ -6,6 +6,8 @@ import { Logo } from '../../atoms/Logo'
 
 export type AuthLayoutProps = {
   bannerSrc: string
+  /** Responsive candidates for the banner (`srcset`), e.g. `"/b-816.webp 816w, /b.webp 1344w"`. */
+  bannerSrcSet?: string
   bannerAlt: string
   /** CSS object-position for the banner crop (matches the Figma crop of each page). */
   bannerPosition?: string
@@ -44,6 +46,7 @@ function BackgroundSymbol({ className }: { className: string }) {
  */
 export function AuthLayout({
   bannerSrc,
+  bannerSrcSet,
   bannerAlt,
   bannerPosition = 'center',
   title,
@@ -60,7 +63,13 @@ export function AuthLayout({
         <div className="relative aspect-6/5 w-full shrink-0 overflow-hidden lg:aspect-auto lg:w-102">
           <img
             src={bannerSrc}
+            srcSet={bannerSrcSet}
+            // 408px wide beside the form from `lg` up, full card width below it.
+            sizes={bannerSrcSet ? '(min-width: 1024px) 408px, 100vw' : undefined}
             alt={bannerAlt}
+            // The banner is the page's LCP element: fetch it first and never lazy-load it.
+            fetchPriority="high"
+            decoding="async"
             className="absolute inset-0 size-full object-cover"
             style={{ objectPosition: bannerPosition }}
           />

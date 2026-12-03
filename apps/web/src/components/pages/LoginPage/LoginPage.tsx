@@ -15,7 +15,8 @@ export function LoginPage() {
 
   return (
     <AuthLayout
-      bannerSrc="/banner-login.png"
+      bannerSrc="/banner-login.webp"
+      bannerSrcSet="/banner-login-816.webp 816w, /banner-login.webp 1344w"
       bannerAlt="Pessoa programando em um ambiente com telas e circuitos em verde"
       bannerPosition="51% center"
       title="Login"
